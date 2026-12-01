@@ -1,57 +1,142 @@
-<!DOCTYPE html>
-<html lang="tr">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GoWinPlay Studios</title>
-<meta name="description" content="GoWinPlay Studios, mobil strateji oyunları geliştiren bağımsız bir oyun stüdyosudur.">
-<style>
-  :root { --bg:#0f1420; --card:#171e2e; --text:#e8ecf4; --muted:#9aa6bd; --accent:#4f8cff; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-         background:var(--bg); color:var(--text); line-height:1.6; }
-  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
-  header { padding:72px 0 40px; text-align:center; }
-  h1 { font-size:2.4rem; margin:0 0 12px; letter-spacing:.5px; }
-  h1 span { color:var(--accent); }
-  .tag { color:var(--muted); font-size:1.1rem; margin:0; }
-  section { background:var(--card); border-radius:14px; padding:28px; margin:20px 0; }
-  h2 { margin:0 0 10px; font-size:1.2rem; }
-  p { margin:0 0 10px; }
-  .badge { display:inline-block; font-size:.8rem; padding:3px 10px; border-radius:999px;
-           background:rgba(79,140,255,.15); color:var(--accent); margin-bottom:10px; }
-  a { color:var(--accent); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:32px 0 48px; }
-</style>
+<meta name="description" content="Independent mobile game studio and publisher. Our first game is Rise of Thrones, a medieval real-time strategy game coming soon to Android.">
+<link rel="canonical" href="https://gowinplaystudios.com/">
+<link rel="alternate" hreflang="en" href="https://gowinplaystudios.com/">
+<link rel="alternate" hreflang="tr" href="https://gowinplaystudios.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://gowinplaystudios.com/">
+<meta name="theme-color" content="#14243F">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoWinPlay Studios">
+<meta property="og:title" content="GoWinPlay Studios">
+<meta property="og:description" content="Independent mobile game studio and publisher. Our first game is Rise of Thrones, a medieval real-time strategy game coming soon to Android.">
+<meta property="og:url" content="https://gowinplaystudios.com/">
+<meta property="og:image" content="https://gowinplaystudios.com/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GoWinPlay Studios logo with three slanted tiles: go, win, play">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GoWinPlay Studios">
+<meta name="twitter:description" content="Independent mobile game studio and publisher. Our first game is Rise of Thrones, a medieval real-time strategy game coming soon to Android.">
+<meta name="twitter:image" content="https://gowinplaystudios.com/assets/og-en.png">
+<link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://gowinplaystudios.com/#organization",
+      "name": "GoWinPlay Studios",
+      "url": "https://gowinplaystudios.com/",
+      "logo": "https://gowinplaystudios.com/assets/logo-512.png",
+      "email": "gowinplaystudios@gmail.com",
+      "description": "Independent mobile game studio and publisher. Our first game is Rise of Thrones, a medieval real-time strategy game coming soon to Android."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gowinplaystudios.com/#website",
+      "url": "https://gowinplaystudios.com/",
+      "name": "GoWinPlay Studios",
+      "inLanguage": [
+        "en",
+        "tr"
+      ],
+      "publisher": {
+        "@id": "https://gowinplaystudios.com/#organization"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>GoWin<span>Play</span> Studios</h1>
-    <p class="tag">Bağımsız mobil oyun stüdyosu</p>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top dark">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="GoWinPlay Studios"><img src="assets/logo-mark-dark.svg" alt="" width="40" height="40"></a>
+    <nav class="nav" aria-label="GoWinPlay Studios"><a class="opt" href="#studio">Studio</a><a href="#games">Games</a><a href="#contact">Contact</a></nav>
+    <nav class="lang" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="tr/" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a></nav>
+  </div>
+</header>
 
-  <section>
-    <h2>Hakkımızda</h2>
-    <p>GoWinPlay Studios, mobil platformlar için strateji oyunları geliştiren küçük, bağımsız bir stüdyodur. Rekabetçi ve maç bazlı oyun deneyimlerine odaklanıyoruz.</p>
-  </section>
+<main id="main" tabindex="-1">
+<section class="hero dark" id="top">
+  <svg class="field" aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 700"><path d="M-40 700L109 0H229L80 700ZM470 700L619 0H649L500 700ZM760 700L909 0H1249L1100 700Z" fill="#182B4B"/></svg>
+  <div class="wrap">
+    <div class="copy">
+      <h1><picture><source media="(max-width:640px)" srcset="assets/logo-stacked-dark.svg" width="676" height="378"><img src="assets/logo-dark.svg" alt="GoWinPlay Studios" width="1539" height="242"></picture><span>Mobile games you play to win.</span></h1>
+      <p class="lead">We are an independent studio that makes and publishes strategy games for phones.</p>
+      <a class="cta" href="#games">See our games</a>
+    </div>
+    <img class="tiles" src="assets/go-win-play.svg" width="720" height="500" alt="">
+  </div>
+</section>
 
-  <section>
-    <span class="badge">Geliştirme aşamasında</span>
-    <h2>İlk projemiz</h2>
-    <p>Maç bazlı bir mobil strateji (RTS) oyunu üzerinde çalışıyoruz. Detaylar yakında burada olacak.</p>
-  </section>
+<section class="studio" id="studio">
+  <div class="wrap">
+    <h2>The studio</h2>
+    <div class="copy"><p class="lead">GoWinPlay Studios is a small, independent mobile game studio and publisher. We focus on strategy games that are competitive and played match by match.</p><p>Our first game is in development now and will be released under the GoWinPlay Studios name.</p></div>
+  </div>
+</section>
 
-  <section>
-    <h2>İletişim</h2>
-    <p>Sorularınız ve geri bildirimleriniz için: <a href="mailto:info@gowinplaystudios.com">info@gowinplaystudios.com</a></p>
-  </section>
+<section class="games" id="games">
+  <div class="wrap">
+    <h2>Games</h2>
+    <ul class="game-list">
+      <!-- One li per game. Copy the Rise of Thrones li for the next title. -->
+      <li>
+        <article class="rot dark" id="rise-of-thrones">
+          <div class="rot-top">
+            <div class="rot-copy">
+              <p class="rot-by">A GoWinPlay Studios game</p>
+              <div class="rot-title"><img src="assets/rise-of-thrones/icon.webp" width="256" height="256" alt=""><h3 class="name">Rise of Thrones</h3></div>
+              <p>A medieval real-time strategy game for mobile. Gather food, wood, stone and gold, build your kingdom, move up through three ages and bring down the enemy castle before yours falls.</p>
+              <p class="rot-soon">Coming soon to Android</p>
+              <p class="rot-pub">Published by GoWinPlay Studios</p>
+              <!-- GAME SITE BUTTON: when https://riseofthrones.com is live, put this line here (outside the comment):
+              <a class="cta" href="https://riseofthrones.com/">riseofthrones.com</a>
+              -->
+            </div>
+            <div class="rot-art"><img src="assets/rise-of-thrones/castle.webp" width="1100" height="1000" alt="A blue-roofed stone castle on a meadow, in-game view from Rise of Thrones" loading="lazy"></div>
+          </div>
+          <ul class="rot-modes">
+          <li><img src="assets/rise-of-thrones/icon-swords.webp" width="34" height="34" alt="" loading="lazy"><h4>Online, 1v1 and 2v2</h4><p>Play against another player, or team up and fight two against two.</p></li>
+          <li><img src="assets/rise-of-thrones/icon-book.webp" width="34" height="34" alt="" loading="lazy"><h4>Story mode</h4><p>Play The Rise of Akkale mission by mission, from the borderlands to the war for the throne.</p></li>
+          <li><img src="assets/rise-of-thrones/icon-calendar.webp" width="34" height="34" alt="" loading="lazy"><h4>Daily challenge</h4><p>A new match with its own rule every day.</p></li>
+          <li><img src="assets/rise-of-thrones/icon-replay.webp" width="34" height="34" alt="" loading="lazy"><h4>Replays</h4><p>Watch your matches again and see where they turned.</p></li>
+          </ul>
+        </article>
+      </li>
+    </ul>
+  </div>
+</section>
 
-  <footer>
-    &copy; <span id="y">2026</span> GoWinPlay Studios
-  </footer>
-</div>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<section class="contact" id="contact">
+  <div class="wrap"><div class="copy">
+    <h2>Contact</h2>
+    <p>Questions about the studio or a game? Write to us.</p>
+    <!-- Contact address for now. To change it: both places on the next line, the JSON-LD above, the other language, and the riseofthrones site. -->
+    <p><a class="mail" href="mailto:gowinplaystudios@gmail.com">gowinplaystudios@gmail.com</a></p>
+  </div></div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <img src="assets/logo-dark.svg" width="1539" height="242" alt="GoWinPlay Studios" loading="lazy">
+    <p>© 2026 GoWinPlay Studios. Rise of Thrones is a GoWinPlay Studios game. It is in development, so what you see here may change. Android is a trademark of Google LLC. <a href="privacy.html">Privacy policy</a></p>
+  </div>
+</footer>
 </body>
 </html>
